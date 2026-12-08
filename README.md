@@ -16,7 +16,5 @@ I’m currently working on OPTIC, an edge-optimized real-time computer vision pi
 ![](https://github-contributor-stats.vercel.app/api?username=tanwar21-code&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=tanwar21-code)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=perisicnikola37)
 ```[cite: 1]
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
