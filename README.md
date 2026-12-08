@@ -1,10 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0B0C10,60:14283D,100:38BDF8&height=90&section=header" width="100%" />
   <a href="https://himanshutanwar.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=48&duration=1800&pause=100000&color=F4F6FA&center=true&vCenter=true&repeat=false&width=900&height=75&lines=HIMANSHU+TANWAR" alt="Himanshu Tanwar" />
+    <img src="./banner.svg" alt="Himanshu Tanwar — AI Engineer" width="100%" />
   </a>
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&height=38&lines=AI+ENGINEER+%E2%80%A2+COMPUTER+VISION+%E2%80%A2+LLM+SYSTEMS;BUILDING+VYOM+%7C+SPARC+%7C+OPTIC" alt="Role" />
 </div>
 <div align="center">
 
