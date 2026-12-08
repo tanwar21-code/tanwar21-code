@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0C10,50:162B3A,100:0B0C10&height=230&section=header&text=Himanshu%20Tanwar&fontSize=58&fontColor=F4F6FA&fontAlignY=40&desc=AI%20Engineer&descSize=22&descAlignY=63&descColor=38BDF8&animation=fadeIn" alt="Himanshu Tanwar Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B0C10,50:122B40,100:0B0C10&height=210&section=header&text=HIMANSHU%20TANWAR&fontSize=52&fontColor=F4F6FA&stroke=38BDF8&strokeWidth=1&fontAlignY=42&animation=twinkling" alt="Himanshu Tanwar Banner" width="100%" />
+  <br />
+  <a href="https://himanshutanwar.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=%3E_AI+ENGINEER;%3E_PLANETARY+COMPUTER+VISION+%2F%2F+VYOM;%3E_LLM+ROUTING+%26+CACHING+%2F%2F+SPARC;%3E_EDGE+TENSORRT+INT8+%2F%2F+OPTIC" alt="Typing SVG" />
+  </a>
 </div>
 <div align="center">
 
