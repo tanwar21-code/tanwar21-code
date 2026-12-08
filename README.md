@@ -1,9 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B0C10,50:122B40,100:0B0C10&height=210&section=header&text=HIMANSHU%20TANWAR&fontSize=52&fontColor=F4F6FA&stroke=38BDF8&strokeWidth=1&fontAlignY=42&animation=twinkling" alt="Himanshu Tanwar Banner" width="100%" />
-  <br />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0B0C10,60:14283D,100:38BDF8&height=90&section=header" width="100%" />
   <a href="https://himanshutanwar.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=%3E_AI+ENGINEER;%3E_PLANETARY+COMPUTER+VISION+%2F%2F+VYOM;%3E_LLM+ROUTING+%26+CACHING+%2F%2F+SPARC;%3E_EDGE+TENSORRT+INT8+%2F%2F+OPTIC" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=48&duration=1800&pause=100000&color=F4F6FA&center=true&vCenter=true&repeat=false&width=900&height=75&lines=HIMANSHU+TANWAR" alt="Himanshu Tanwar" />
   </a>
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&height=38&lines=AI+ENGINEER+%E2%80%A2+COMPUTER+VISION+%E2%80%A2+LLM+SYSTEMS;BUILDING+VYOM+%7C+SPARC+%7C+OPTIC" alt="Role" />
 </div>
 <div align="center">
 
