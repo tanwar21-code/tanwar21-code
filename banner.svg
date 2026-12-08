@@ -1,0 +1,141 @@
+<svg viewBox="0 0 1200 320" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080C" />
+      <stop offset="50%" stop-color="#0D1724" />
+      <stop offset="100%" stop-color="#07080C" />
+    </linearGradient>
+
+    
+    <radialGradient id="cyanGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="chromeText" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#F4F6FA" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+
+    
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .scanline {
+      animation: scan 5.5s ease-in-out infinite;
+    }
+    .pulse {
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+    .wave1 {
+      animation: floatWave 8s ease-in-out infinite alternate;
+    }
+    .title {
+      font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 62px;
+      letter-spacing: 9px;
+      fill: url(#chromeText);
+    }
+    .subtitle {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 5px;
+      fill: #38BDF8;
+    }
+    .hud {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+      font-size: 12px;
+      letter-spacing: 2px;
+      fill: #8E95A5;
+    }
+    .hud-cyan {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      fill: #0B0C10;
+    }
+    @keyframes scan {
+      0%   { transform: translateY(24px); opacity: 0; }
+      15%  { opacity: 0.9; }
+      85%  { opacity: 0.9; }
+      100% { transform: translateY(296px); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.25; }
+    }
+    @keyframes floatWave {
+      0%   { transform: translateX(0px); }
+      100% { transform: translateX(-24px); }
+    }
+  </style>
+
+  
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="18" fill="url(#cyanGlow)" />
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#F4F6FA" stroke-opacity="0.1" stroke-width="1.5" />
+
+  
+  <path class="wave1" d="M 0 282 Q 300 248 600 278 T 1240 268 L 1240 320 L 0 320 Z" fill="#38BDF8" fill-opacity="0.06" />
+  <path d="M 0 294 Q 320 268 640 292 T 1200 284 L 1200 320 L 0 320 Z" fill="#38BDF8" fill-opacity="0.09" />
+
+  
+  <rect class="scanline" x="40" y="0" width="1120" height="2" fill="url(#scanGrad)" />
+
+  
+  <circle class="pulse" cx="46" cy="40" r="4.5" fill="#38BDF8" />
+  <text x="60" y="44" class="hud">SYS // ACTIVE · AI_ENGINEER</text>
+
+  
+  <rect x="1010" y="27" width="152" height="22" rx="4" fill="#38BDF8" />
+  <text x="1086" y="42" text-anchor="middle" class="hud-cyan">CV_MODE · 0.99</text>
+
+  
+  <g stroke="#38BDF8" stroke-width="2" fill="none" stroke-opacity="0.75">
+    
+    <path d="M 155 108 L 155 88 L 175 88" />
+    
+    <path d="M 1025 88 L 1045 88 L 1045 108" />
+    
+    <path d="M 155 218 L 155 238 L 175 238" />
+    
+    <path d="M 1025 238 L 1045 238 L 1045 218" />
+  </g>
+  <rect x="155" y="88" width="890" height="150" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="6 6" />
+
+  
+  <text x="600" y="168" text-anchor="middle" class="title" filter="url(#glow)">HIMANSHU TANWAR</text>
+  <line x1="420" y1="186" x2="780" y2="186" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+  <text x="600" y="214" text-anchor="middle" class="subtitle">AI ENGINEER  //  CV · LLM SYSTEMS · TENSORRT</text>
+
+  
+  <text x="42" y="294" class="hud">FLAGSHIPS: VYOM · SPARC · OPTIC</text>
+  <text x="1158" y="294" text-anchor="end" class="hud">HIMANSHUTANWAR.VERCEL.APP</text>
+</svg>
