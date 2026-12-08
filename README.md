@@ -1,7 +1,6 @@
-# 💫 About Me:
-I’m currently working on OPTIC, an edge-optimized real-time computer vision pipeline built with PyTorch, ONNX, and a C++ TensorRT INT8 inference engine.<br>I’m looking to collaborate on applied AI/ML systems, edge inference optimization, and computer vision projects.<br>I’m looking for help with publishing my first undergraduate AI/ML research paper and low-latency model deployment.<br>I’m currently learning C++ TensorRT optimization, advanced Data Structures and Algorithms, and system-level ML engineering.
-
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0C10,50:162B3A,100:0B0C10&height=230&section=header&text=Himanshu%20Tanwar&fontSize=58&fontColor=F4F6FA&fontAlignY=40&desc=AI%20Engineer&descSize=22&descAlignY=63&descColor=38BDF8&animation=fadeIn" alt="Himanshu Tanwar Banner" width="100%" />
+</div>
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/himanshu-tanwar-ai)
