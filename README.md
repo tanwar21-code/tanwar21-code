@@ -1,9 +1,12 @@
 <div align="center">
   <a href="https://himanshutanwar.vercel.app">
-    <img src="./banner.svg" alt="Himanshu Tanwar — AI Engineer" width="100%" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:0F3D3E,100:00F5D4&height=210&section=header&text=HIMANSHU%20TANWAR&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20ENGINEER&descAlignY=58&descSize=18&descColor=00F5D4" width="100%" alt="Himanshu Tanwar — AI Engineer" />
+  </a>
+  <br />
+  <a href="https://himanshutanwar.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems+%26+AI+Agents;Deep+Learning+%7C+LLMs+%7C+Full-Stack+AI;Turning+Research+into+Production" alt="Typing Animation" />
   </a>
 </div>
-<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/himanshu-tanwar-ai)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tanwar21-code)
